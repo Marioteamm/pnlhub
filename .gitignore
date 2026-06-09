@@ -1,0 +1,65 @@
+# ── Secrets ───────────────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+.env.local
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# ── Runtime data (never commit) ───────────────────────────────────────────────
+data/*
+!data/.gitkeep
+data/bot.pid
+
+# Database files (any location)
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# User exports (Excel / PDF)
+data/exports/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# ── IDE / OS ──────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Testing / coverage ────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# ── Local dev artifacts ───────────────────────────────────────────────────────
+*.bak
+*.tmp
+debug_mexc_fields.py
